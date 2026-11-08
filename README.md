@@ -1,13 +1,22 @@
-<p align="right">
+<div align="right">
   English | <a href="./README.zh.md">简体中文</a>
-</p>
+</div>
+
+<div align="center">
 
 # Awesome Ghibli Images
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
+A curated collection of high-resolution still images officially released by Studio Ghibli.
 
-A curated list of awesome Studio Ghibli resources, projects, and images.
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![License](https://img.shields.io/badge/license-CC0--1.0-blue.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/chius-me/awesome-ghibli-images/pulls)
+
+[Contents](#contents-sorted-by-year) · [Official Statement](http://www.ghibli.jp/info/013344/) · [Personal Home](https://chius.cc)
+
+</div>
+
+---
 
 ## Acknowledgements
 
@@ -2427,3 +2436,13 @@ Official statement: [http://www.ghibli.jp/info/013344/](http://www.ghibli.jp/inf
         <td align="center"><a href="https://www.ghibli.jp/gallery/nausicaa050.jpg"><img src="https://www.ghibli.jp/gallery/nausicaa050.jpg" width="300" alt="nausicaa050"/><br /><sub><b>nausicaa050</b></sub></a></td>
     </tr>
 </table>
+
+---
+
+## 📄 License
+
+This curated list is dedicated to the public domain under [CC0 1.0 Universal](LICENSE). Official still images are copyright © Studio Ghibli, provided for free use within the bounds of common sense.
+
+<div align="center">
+  <sub>Curated with ❤️ by <a href="https://chius.cc">Chius</a></sub>
+</div>

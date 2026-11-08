@@ -1,13 +1,22 @@
-<p align="right">
+<div align="right">
   <a href="./README.md">English</a> | 简体中文
-</p>
+</div>
+
+<div align="center">
 
 # Awesome Ghibli Images
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
+吉卜力工作室官方全作品高清剧照精选集（在常识范围内自由使用）。
 
-精选的吉卜力工作室资源、项目和图片合集。
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![License](https://img.shields.io/badge/license-CC0--1.0-blue.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/chius-me/awesome-ghibli-images/pulls)
+
+[目录](#目录按年份排序) · [官方声明](http://www.ghibli.jp/info/013344/) · [个人主页](https://chius.cc)
+
+</div>
+
+---
 
 ## 鸣谢
 
@@ -2427,3 +2436,13 @@
         <td align="center"><a href="https://www.ghibli.jp/gallery/nausicaa050.jpg"><img src="https://www.ghibli.jp/gallery/nausicaa050.jpg" width="300" alt="nausicaa050"/><br /><sub><b>nausicaa050</b></sub></a></td>
     </tr>
 </table>
+
+---
+
+## 📄 许可证
+
+本列表采用 [CC0 1.0 Universal](LICENSE) 授权发布。剧照原图版权归吉卜力工作室 © Studio Ghibli 所有，遵循其在常识范围内的自由使用声明。
+
+<div align="center">
+  <sub>Curated with ❤️ by <a href="https://chius.cc">Chius</a></sub>
+</div>
