@@ -1,18 +1,15 @@
 <div align="center">
 
 # (2013) The Tale of the Princess Kaguya
-### かぐや姫の物語 · 辉夜姬物语
+<sub>かぐや姫の物語 · 辉夜姬物语</sub>
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [‹ 2014 When Marnie Was There](./marnie.md) · [2013 The Wind Rises ›](./kazetachinu.md)
+Isao Takahata · 50 stills · [Official Gallery](https://www.ghibli.jp/works/kaguyahime/) · [Usage Policy](https://www.ghibli.jp/info/013344/)
+
+[← EN](../README.md) · [← 中文](../README.zh.md) · [‹ 2014 When Marnie Was There](./marnie.md) · [2013 The Wind Rises ›](./kazetachinu.md)
 
 </div>
 
 ---
-
-- **Director / 导演:** Isao Takahata (高畑勲 / 高畑勋)
-- **Official Gallery / 官方图库:** [https://www.ghibli.jp/works/kaguyahime/](https://www.ghibli.jp/works/kaguyahime/)
-- **Released Stills / 官方剧照数:** 50
-- **Usage Policy / 使用声明:** Free for use within the bounds of common sense ([Official Statement](https://www.ghibli.jp/info/013344/)) · 在常识范围内自由使用
 
 <table>
     <tr>
@@ -105,6 +102,6 @@
 
 <div align="center">
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [‹ 2014 When Marnie Was There](./marnie.md) · [2013 The Wind Rises ›](./kazetachinu.md)
+[← EN](../README.md) · [← 中文](../README.zh.md) · [‹ 2014 When Marnie Was There](./marnie.md) · [2013 The Wind Rises ›](./kazetachinu.md)
 
 </div>

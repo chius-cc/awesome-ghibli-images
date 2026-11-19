@@ -1,18 +1,15 @@
 <div align="center">
 
 # (2010) The Secret World of Arrietty
-### 借りぐらしのアリエッティ · 借东西的小人阿莉埃蒂
+<sub>借りぐらしのアリエッティ · 借东西的小人阿莉埃蒂</sub>
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [‹ 2011 From Up on Poppy Hill](./kokurikozaka.md) · [2008 Ponyo ›](./ponyo.md)
+Hiromasa Yonebayashi · 50 stills · [Official Gallery](https://www.ghibli.jp/works/karigurashi/) · [Usage Policy](https://www.ghibli.jp/info/013344/)
+
+[← EN](../README.md) · [← 中文](../README.zh.md) · [‹ 2011 From Up on Poppy Hill](./kokurikozaka.md) · [2008 Ponyo ›](./ponyo.md)
 
 </div>
 
 ---
-
-- **Director / 导演:** Hiromasa Yonebayashi (米林宏昌 / 米林宏昌)
-- **Official Gallery / 官方图库:** [https://www.ghibli.jp/works/karigurashi/](https://www.ghibli.jp/works/karigurashi/)
-- **Released Stills / 官方剧照数:** 50
-- **Usage Policy / 使用声明:** Free for use within the bounds of common sense ([Official Statement](https://www.ghibli.jp/info/013344/)) · 在常识范围内自由使用
 
 <table>
     <tr>
@@ -105,6 +102,6 @@
 
 <div align="center">
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [‹ 2011 From Up on Poppy Hill](./kokurikozaka.md) · [2008 Ponyo ›](./ponyo.md)
+[← EN](../README.md) · [← 中文](../README.zh.md) · [‹ 2011 From Up on Poppy Hill](./kokurikozaka.md) · [2008 Ponyo ›](./ponyo.md)
 
 </div>

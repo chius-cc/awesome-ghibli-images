@@ -1,18 +1,15 @@
 <div align="center">
 
 # (2006) Tales from Earthsea
-### ゲド戦記 · 地海战记
+<sub>ゲド戦記 · 地海战记</sub>
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [‹ 2008 Ponyo](./ponyo.md) · [2004 Howl's Moving Castle ›](./howl.md)
+Goro Miyazaki · 50 stills · [Official Gallery](https://www.ghibli.jp/works/ged/) · [Usage Policy](https://www.ghibli.jp/info/013344/)
+
+[← EN](../README.md) · [← 中文](../README.zh.md) · [‹ 2008 Ponyo](./ponyo.md) · [2004 Howl's Moving Castle ›](./howl.md)
 
 </div>
 
 ---
-
-- **Director / 导演:** Goro Miyazaki (宮崎吾朗 / 宫崎吾朗)
-- **Official Gallery / 官方图库:** [https://www.ghibli.jp/works/ged/](https://www.ghibli.jp/works/ged/)
-- **Released Stills / 官方剧照数:** 50
-- **Usage Policy / 使用声明:** Free for use within the bounds of common sense ([Official Statement](https://www.ghibli.jp/info/013344/)) · 在常识范围内自由使用
 
 <table>
     <tr>
@@ -105,6 +102,6 @@
 
 <div align="center">
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [‹ 2008 Ponyo](./ponyo.md) · [2004 Howl's Moving Castle ›](./howl.md)
+[← EN](../README.md) · [← 中文](../README.zh.md) · [‹ 2008 Ponyo](./ponyo.md) · [2004 Howl's Moving Castle ›](./howl.md)
 
 </div>

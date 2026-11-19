@@ -1,18 +1,15 @@
 <div align="center">
 
 # (2011) From Up on Poppy Hill
-### コクリコ坂から · 虞美人盛开的山坡
+<sub>コクリコ坂から · 虞美人盛开的山坡</sub>
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [‹ 2013 The Wind Rises](./kazetachinu.md) · [2010 The Secret World of Arrietty ›](./karigurashi.md)
+Goro Miyazaki · 50 stills · [Official Gallery](https://www.ghibli.jp/works/kokurikozaka/) · [Usage Policy](https://www.ghibli.jp/info/013344/)
+
+[← EN](../README.md) · [← 中文](../README.zh.md) · [‹ 2013 The Wind Rises](./kazetachinu.md) · [2010 The Secret World of Arrietty ›](./karigurashi.md)
 
 </div>
 
 ---
-
-- **Director / 导演:** Goro Miyazaki (宮崎吾朗 / 宫崎吾朗)
-- **Official Gallery / 官方图库:** [https://www.ghibli.jp/works/kokurikozaka/](https://www.ghibli.jp/works/kokurikozaka/)
-- **Released Stills / 官方剧照数:** 50
-- **Usage Policy / 使用声明:** Free for use within the bounds of common sense ([Official Statement](https://www.ghibli.jp/info/013344/)) · 在常识范围内自由使用
 
 <table>
     <tr>
@@ -105,6 +102,6 @@
 
 <div align="center">
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [‹ 2013 The Wind Rises](./kazetachinu.md) · [2010 The Secret World of Arrietty ›](./karigurashi.md)
+[← EN](../README.md) · [← 中文](../README.zh.md) · [‹ 2013 The Wind Rises](./kazetachinu.md) · [2010 The Secret World of Arrietty ›](./karigurashi.md)
 
 </div>

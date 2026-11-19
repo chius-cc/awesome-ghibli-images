@@ -1,21 +1,17 @@
 <div align="center">
 
 # (2023) The Boy and the Heron
-### 君たちはどう生きるか · 你想活出怎样的人生
+<sub>君たちはどう生きるか · 你想活出怎样的人生</sub>
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [2020 Earwig and the Witch ›](./aya.md)
+Hayao Miyazaki · 50 stills · [Official Gallery](https://www.ghibli.jp/works/kimitachi/) · [Usage Policy](https://www.ghibli.jp/info/013344/)
+
+[← EN](../README.md) · [← 中文](../README.zh.md) · [2020 Earwig and the Witch ›](./aya.md)
 
 </div>
 
 ---
 
-- **Director / 导演:** Hayao Miyazaki (宮崎駿 / 宫崎骏)
-- **Official Gallery / 官方图库:** [https://www.ghibli.jp/works/kimitachi/](https://www.ghibli.jp/works/kimitachi/)
-- **Released Stills / 官方剧照数:** 50
-- **Usage Policy / 使用声明:** Free for use within the bounds of common sense ([Official Statement](https://www.ghibli.jp/info/013344/)) · 在常识范围内自由使用
-
-> **Note:** The official gallery displays 50 stills numbered 001–052, skipping 015 and 018 (which remain hosted on Ghibli's CDN as unlisted files).
-> **说明：** 官方页面展示的 50 张剧照编号跨越 001–052，跳过了 015 与 018（这两张旧图目前仍留存在官网 CDN 上可访问）。
+> The official gallery displays 50 stills numbered 001–052, skipping 015 and 018 (which remain hosted on Ghibli's CDN as unlisted files).
 
 <table>
     <tr>
@@ -105,7 +101,7 @@
 </table>
 
 <details>
-<summary>Unlisted Archive Stills on Studio Ghibli CDN (2) / 官网未列出但 CDN 仍可访问的旧编号剧照</summary>
+<summary>Unlisted Archive Stills (2)</summary>
 
 <table>
     <tr>
@@ -120,6 +116,6 @@
 
 <div align="center">
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [2020 Earwig and the Witch ›](./aya.md)
+[← EN](../README.md) · [← 中文](../README.zh.md) · [2020 Earwig and the Witch ›](./aya.md)
 
 </div>

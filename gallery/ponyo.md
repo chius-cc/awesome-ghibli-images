@@ -1,18 +1,15 @@
 <div align="center">
 
 # (2008) Ponyo
-### 崖の上のポニョ · 悬崖上的金鱼姬
+<sub>崖の上のポニョ · 悬崖上的金鱼姬</sub>
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [‹ 2010 The Secret World of Arrietty](./karigurashi.md) · [2006 Tales from Earthsea ›](./ged.md)
+Hayao Miyazaki · 50 stills · [Official Gallery](https://www.ghibli.jp/works/ponyo/) · [Usage Policy](https://www.ghibli.jp/info/013344/)
+
+[← EN](../README.md) · [← 中文](../README.zh.md) · [‹ 2010 The Secret World of Arrietty](./karigurashi.md) · [2006 Tales from Earthsea ›](./ged.md)
 
 </div>
 
 ---
-
-- **Director / 导演:** Hayao Miyazaki (宮崎駿 / 宫崎骏)
-- **Official Gallery / 官方图库:** [https://www.ghibli.jp/works/ponyo/](https://www.ghibli.jp/works/ponyo/)
-- **Released Stills / 官方剧照数:** 50
-- **Usage Policy / 使用声明:** Free for use within the bounds of common sense ([Official Statement](https://www.ghibli.jp/info/013344/)) · 在常识范围内自由使用
 
 <table>
     <tr>
@@ -105,6 +102,6 @@
 
 <div align="center">
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [‹ 2010 The Secret World of Arrietty](./karigurashi.md) · [2006 Tales from Earthsea ›](./ged.md)
+[← EN](../README.md) · [← 中文](../README.zh.md) · [‹ 2010 The Secret World of Arrietty](./karigurashi.md) · [2006 Tales from Earthsea ›](./ged.md)
 
 </div>

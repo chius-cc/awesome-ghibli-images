@@ -1,18 +1,15 @@
 <div align="center">
 
 # (2002) Ghiblies Episode 2
-### ギブリーズ episode2 · 吉卜力实验剧场：Episode 2
+<sub>ギブリーズ episode2 · 吉卜力实验剧场：Episode 2</sub>
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [‹ 2002 The Cat Returns](./baron.md) · [2001 Spirited Away ›](./chihiro.md)
+Yoshiyuki Momose · 50 stills · [Official Gallery](https://www.ghibli.jp/works/ghiblies/) · [Usage Policy](https://www.ghibli.jp/info/013344/)
+
+[← EN](../README.md) · [← 中文](../README.zh.md) · [‹ 2002 The Cat Returns](./baron.md) · [2001 Spirited Away ›](./chihiro.md)
 
 </div>
 
 ---
-
-- **Director / 导演:** Yoshiyuki Momose (百瀬義行 / 百濑义行)
-- **Official Gallery / 官方图库:** [https://www.ghibli.jp/works/ghiblies/](https://www.ghibli.jp/works/ghiblies/)
-- **Released Stills / 官方剧照数:** 50
-- **Usage Policy / 使用声明:** Free for use within the bounds of common sense ([Official Statement](https://www.ghibli.jp/info/013344/)) · 在常识范围内自由使用
 
 <table>
     <tr>
@@ -105,6 +102,6 @@
 
 <div align="center">
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [‹ 2002 The Cat Returns](./baron.md) · [2001 Spirited Away ›](./chihiro.md)
+[← EN](../README.md) · [← 中文](../README.zh.md) · [‹ 2002 The Cat Returns](./baron.md) · [2001 Spirited Away ›](./chihiro.md)
 
 </div>

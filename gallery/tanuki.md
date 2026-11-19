@@ -1,18 +1,15 @@
 <div align="center">
 
 # (1994) Pom Poko
-### 平成狸合戦ぽんぽこ · 百变狸猫
+<sub>平成狸合戦ぽんぽこ · 百变狸猫</sub>
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [‹ 1995 On Your Mark](./onyourmark.md) · [1993 Ocean Waves ›](./umi.md)
+Isao Takahata · 50 stills · [Official Gallery](https://www.ghibli.jp/works/tanuki/) · [Usage Policy](https://www.ghibli.jp/info/013344/)
+
+[← EN](../README.md) · [← 中文](../README.zh.md) · [‹ 1995 On Your Mark](./onyourmark.md) · [1993 Ocean Waves ›](./umi.md)
 
 </div>
 
 ---
-
-- **Director / 导演:** Isao Takahata (高畑勲 / 高畑勋)
-- **Official Gallery / 官方图库:** [https://www.ghibli.jp/works/tanuki/](https://www.ghibli.jp/works/tanuki/)
-- **Released Stills / 官方剧照数:** 50
-- **Usage Policy / 使用声明:** Free for use within the bounds of common sense ([Official Statement](https://www.ghibli.jp/info/013344/)) · 在常识范围内自由使用
 
 <table>
     <tr>
@@ -105,6 +102,6 @@
 
 <div align="center">
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [‹ 1995 On Your Mark](./onyourmark.md) · [1993 Ocean Waves ›](./umi.md)
+[← EN](../README.md) · [← 中文](../README.zh.md) · [‹ 1995 On Your Mark](./onyourmark.md) · [1993 Ocean Waves ›](./umi.md)
 
 </div>

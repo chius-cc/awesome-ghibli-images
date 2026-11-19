@@ -1,18 +1,15 @@
 <div align="center">
 
 # (1997) Princess Mononoke
-### もののけ姫 · 幽灵公主
+<sub>もののけ姫 · 幽灵公主</sub>
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [‹ 1999 My Neighbors the Yamadas](./yamada.md) · [1995 Whisper of the Heart ›](./mimi.md)
+Hayao Miyazaki · 50 stills · [Official Gallery](https://www.ghibli.jp/works/mononoke/) · [Usage Policy](https://www.ghibli.jp/info/013344/)
+
+[← EN](../README.md) · [← 中文](../README.zh.md) · [‹ 1999 My Neighbors the Yamadas](./yamada.md) · [1995 Whisper of the Heart ›](./mimi.md)
 
 </div>
 
 ---
-
-- **Director / 导演:** Hayao Miyazaki (宮崎駿 / 宫崎骏)
-- **Official Gallery / 官方图库:** [https://www.ghibli.jp/works/mononoke/](https://www.ghibli.jp/works/mononoke/)
-- **Released Stills / 官方剧照数:** 50
-- **Usage Policy / 使用声明:** Free for use within the bounds of common sense ([Official Statement](https://www.ghibli.jp/info/013344/)) · 在常识范围内自由使用
 
 <table>
     <tr>
@@ -105,6 +102,6 @@
 
 <div align="center">
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [‹ 1999 My Neighbors the Yamadas](./yamada.md) · [1995 Whisper of the Heart ›](./mimi.md)
+[← EN](../README.md) · [← 中文](../README.zh.md) · [‹ 1999 My Neighbors the Yamadas](./yamada.md) · [1995 Whisper of the Heart ›](./mimi.md)
 
 </div>

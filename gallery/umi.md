@@ -1,18 +1,15 @@
 <div align="center">
 
 # (1993) Ocean Waves
-### 海がきこえる · 听见涛声
+<sub>海がきこえる · 听见涛声</sub>
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [‹ 1994 Pom Poko](./tanuki.md) · [1992 Porco Rosso ›](./porco.md)
+Tomomi Mochizuki · 50 stills · [Official Gallery](https://www.ghibli.jp/works/umi/) · [Usage Policy](https://www.ghibli.jp/info/013344/)
+
+[← EN](../README.md) · [← 中文](../README.zh.md) · [‹ 1994 Pom Poko](./tanuki.md) · [1992 Porco Rosso ›](./porco.md)
 
 </div>
 
 ---
-
-- **Director / 导演:** Tomomi Mochizuki (望月智充 / 望月智充)
-- **Official Gallery / 官方图库:** [https://www.ghibli.jp/works/umi/](https://www.ghibli.jp/works/umi/)
-- **Released Stills / 官方剧照数:** 50
-- **Usage Policy / 使用声明:** Free for use within the bounds of common sense ([Official Statement](https://www.ghibli.jp/info/013344/)) · 在常识范围内自由使用
 
 <table>
     <tr>
@@ -105,6 +102,6 @@
 
 <div align="center">
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [‹ 1994 Pom Poko](./tanuki.md) · [1992 Porco Rosso ›](./porco.md)
+[← EN](../README.md) · [← 中文](../README.zh.md) · [‹ 1994 Pom Poko](./tanuki.md) · [1992 Porco Rosso ›](./porco.md)
 
 </div>

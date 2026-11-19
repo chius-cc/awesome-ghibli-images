@@ -430,7 +430,7 @@ def render_gallery_md(
     prev_work: dict[str, Any] | None,
     next_work: dict[str, Any] | None,
 ) -> str:
-    nav_parts = ["[← English Index](../README.md)", "[← 中文目录](../README.zh.md)"]
+    nav_parts = ["[← EN](../README.md)", "[← 中文](../README.zh.md)"]
     if prev_work:
         nav_parts.append(f"[‹ {prev_work['year']} {prev_work['title_en']}](./{prev_work['slug']}.md)")
     if next_work:
@@ -438,31 +438,24 @@ def render_gallery_md(
     nav_bar = " · ".join(nav_parts)
 
     lines = [
-        f"<div align=\"center\">",
+        '<div align="center">',
         "",
         f"# ({work['year']}) {work['title_en']}",
-        f"### {work['title_ja']} · {work['title_zh']}",
+        f"<sub>{work['title_ja']} · {work['title_zh']}</sub>",
+        "",
+        f"{work['director_en']} · {work['image_count']} stills · [Official Gallery]({work['official_url']}) · [Usage Policy]({OFFICIAL_STATEMENT_URL})",
         "",
         nav_bar,
         "",
         "</div>",
         "",
         "---",
-        "",
-        f"- **Director / 导演:** {work['director_en']} ({work['director_ja']} / {work['director_zh']})",
-        f"- **Official Gallery / 官方图库:** [{work['official_url']}]({work['official_url']})",
-        f"- **Released Stills / 官方剧照数:** {work['image_count']}",
-        f"- **Usage Policy / 使用声明:** Free for use within the bounds of common sense ([Official Statement]({OFFICIAL_STATEMENT_URL})) · 在常识范围内自由使用",
     ]
 
-    if work.get("note_en") or work.get("note_zh"):
-        lines.append("")
-        lines.append(f"> **Note:** {work.get('note_en', '')}")
-        if work.get("note_zh"):
-            lines.append(f"> **说明：** {work['note_zh']}")
+    if work.get("note_en"):
+        lines.extend(["", f"> {work['note_en']}"])
 
-    lines.append("")
-    lines.append(render_image_table(work["images"]))
+    lines.extend(["", render_image_table(work["images"])])
 
     unlisted = work.get("unlisted_archive_images") or []
     if unlisted:
@@ -470,7 +463,7 @@ def render_gallery_md(
             [
                 "",
                 "<details>",
-                f"<summary>Unlisted Archive Stills on Studio Ghibli CDN ({len(unlisted)}) / 官网未列出但 CDN 仍可访问的旧编号剧照</summary>",
+                f"<summary>Unlisted Archive Stills ({len(unlisted)})</summary>",
                 "",
                 render_image_table(unlisted),
                 "",

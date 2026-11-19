@@ -1,18 +1,15 @@
 <div align="center">
 
 # (2002) The Cat Returns
-### 猫の恩返し · 猫的报恩
+<sub>猫の恩返し · 猫的报恩</sub>
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [‹ 2004 Howl's Moving Castle](./howl.md) · [2002 Ghiblies Episode 2 ›](./ghiblies.md)
+Hiroyuki Morita · 50 stills · [Official Gallery](https://www.ghibli.jp/works/baron/) · [Usage Policy](https://www.ghibli.jp/info/013344/)
+
+[← EN](../README.md) · [← 中文](../README.zh.md) · [‹ 2004 Howl's Moving Castle](./howl.md) · [2002 Ghiblies Episode 2 ›](./ghiblies.md)
 
 </div>
 
 ---
-
-- **Director / 导演:** Hiroyuki Morita (森田宏幸 / 森田宏幸)
-- **Official Gallery / 官方图库:** [https://www.ghibli.jp/works/baron/](https://www.ghibli.jp/works/baron/)
-- **Released Stills / 官方剧照数:** 50
-- **Usage Policy / 使用声明:** Free for use within the bounds of common sense ([Official Statement](https://www.ghibli.jp/info/013344/)) · 在常识范围内自由使用
 
 <table>
     <tr>
@@ -105,6 +102,6 @@
 
 <div align="center">
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [‹ 2004 Howl's Moving Castle](./howl.md) · [2002 Ghiblies Episode 2 ›](./ghiblies.md)
+[← EN](../README.md) · [← 中文](../README.zh.md) · [‹ 2004 Howl's Moving Castle](./howl.md) · [2002 Ghiblies Episode 2 ›](./ghiblies.md)
 
 </div>

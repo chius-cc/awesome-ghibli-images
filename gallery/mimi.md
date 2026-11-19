@@ -1,18 +1,15 @@
 <div align="center">
 
 # (1995) Whisper of the Heart
-### 耳をすませば · 侧耳倾听
+<sub>耳をすませば · 侧耳倾听</sub>
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [‹ 1997 Princess Mononoke](./mononoke.md) · [1995 On Your Mark ›](./onyourmark.md)
+Yoshifumi Kondō · 50 stills · [Official Gallery](https://www.ghibli.jp/works/mimi/) · [Usage Policy](https://www.ghibli.jp/info/013344/)
+
+[← EN](../README.md) · [← 中文](../README.zh.md) · [‹ 1997 Princess Mononoke](./mononoke.md) · [1995 On Your Mark ›](./onyourmark.md)
 
 </div>
 
 ---
-
-- **Director / 导演:** Yoshifumi Kondō (近藤喜文 / 近藤喜文)
-- **Official Gallery / 官方图库:** [https://www.ghibli.jp/works/mimi/](https://www.ghibli.jp/works/mimi/)
-- **Released Stills / 官方剧照数:** 50
-- **Usage Policy / 使用声明:** Free for use within the bounds of common sense ([Official Statement](https://www.ghibli.jp/info/013344/)) · 在常识范围内自由使用
 
 <table>
     <tr>
@@ -105,6 +102,6 @@
 
 <div align="center">
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [‹ 1997 Princess Mononoke](./mononoke.md) · [1995 On Your Mark ›](./onyourmark.md)
+[← EN](../README.md) · [← 中文](../README.zh.md) · [‹ 1997 Princess Mononoke](./mononoke.md) · [1995 On Your Mark ›](./onyourmark.md)
 
 </div>

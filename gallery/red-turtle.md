@@ -1,18 +1,15 @@
 <div align="center">
 
 # (2016) The Red Turtle
-### レッドタートル ある島の物語 · 红海龟
+<sub>レッドタートル ある島の物語 · 红海龟</sub>
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [‹ 2020 Earwig and the Witch](./aya.md) · [2014 When Marnie Was There ›](./marnie.md)
+Michaël Dudok de Wit · 50 stills · [Official Gallery](https://www.ghibli.jp/works/red-turtle/) · [Usage Policy](https://www.ghibli.jp/info/013344/)
+
+[← EN](../README.md) · [← 中文](../README.zh.md) · [‹ 2020 Earwig and the Witch](./aya.md) · [2014 When Marnie Was There ›](./marnie.md)
 
 </div>
 
 ---
-
-- **Director / 导演:** Michaël Dudok de Wit (マイケル・デュドク・ドゥ・ヴィット / 迈克尔·度德威特)
-- **Official Gallery / 官方图库:** [https://www.ghibli.jp/works/red-turtle/](https://www.ghibli.jp/works/red-turtle/)
-- **Released Stills / 官方剧照数:** 50
-- **Usage Policy / 使用声明:** Free for use within the bounds of common sense ([Official Statement](https://www.ghibli.jp/info/013344/)) · 在常识范围内自由使用
 
 <table>
     <tr>
@@ -105,6 +102,6 @@
 
 <div align="center">
 
-[← English Index](../README.md) · [← 中文目录](../README.zh.md) · [‹ 2020 Earwig and the Witch](./aya.md) · [2014 When Marnie Was There ›](./marnie.md)
+[← EN](../README.md) · [← 中文](../README.zh.md) · [‹ 2020 Earwig and the Witch](./aya.md) · [2014 When Marnie Was There ›](./marnie.md)
 
 </div>
