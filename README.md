@@ -22,7 +22,6 @@ Official high-resolution still galleries (**26 works · 1,278 stills**) and mach
 - [Galleries](#galleries)
 - [Data & CLI](#data--cli)
 - [Official & Tools](#official--tools)
-- [Related Lists](#related-lists)
 
 ## Galleries
 
@@ -79,11 +78,6 @@ python3 scripts/sync_ghibli.py --check
 - [ghibli-api](https://github.com/ducheharsh/ghibli-api) - Random landscape image API backed by `ghibli.jp`.
 - [ghibli-wallpapers](https://github.com/ChrolloKyber/ghibli-wallpapers) - Curated wallpaper selection.
 - [awesome-studio-ghibli-works-images](https://github.com/awesomedevnotes/awesome-studio-ghibli-works-images) - Original inspiration by [@awesomedevnotes](https://github.com/awesomedevnotes).
-
-## Related Lists
-
-- [awesome-nichijou](https://github.com/chius-me/awesome-nichijou) - Resources for *Nichijou*.
-- [awesome-citytheanimation](https://github.com/chius-me/awesome-citytheanimation) - Resources for *CITY THE ANIMATION*.
 
 ---
 

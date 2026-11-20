@@ -22,7 +22,6 @@
 - [作品画廊](#作品画廊)
 - [数据与脚本](#数据与脚本)
 - [官方与开源工具](#官方与开源工具)
-- [相关列表](#相关列表)
 
 ## 作品画廊
 
@@ -79,11 +78,6 @@ python3 scripts/sync_ghibli.py --check
 - [ghibli-api](https://github.com/ducheharsh/ghibli-api) - 基于官网剧照的随机风景图 API。`[EN]`
 - [ghibli-wallpapers](https://github.com/ChrolloKyber/ghibli-wallpapers) - 精选吉卜力桌面壁纸合集。`[EN]`
 - [awesome-studio-ghibli-works-images](https://github.com/awesomedevnotes/awesome-studio-ghibli-works-images) - 灵感来源（[@awesomedevnotes](https://github.com/awesomedevnotes)）。`[EN]`
-
-## 相关列表
-
-- [awesome-nichijou](https://github.com/chius-me/awesome-nichijou) - 《日常》精选资源清单。
-- [awesome-citytheanimation](https://github.com/chius-me/awesome-citytheanimation) - 《CITY THE ANIMATION》精选资源清单。
 
 ---
 
