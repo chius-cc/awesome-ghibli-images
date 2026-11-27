@@ -10,8 +10,8 @@ Official high-resolution still galleries (**26 works · 1,278 stills**) and mach
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License](https://img.shields.io/badge/license-CC0--1.0-blue.svg)](LICENSE)
-[![Link Check](https://github.com/chius-n/awesome-ghibli-images/actions/workflows/links.yml/badge.svg)](https://github.com/chius-n/awesome-ghibli-images/actions/workflows/links.yml)
-[![Sync Check](https://github.com/chius-n/awesome-ghibli-images/actions/workflows/sync-check.yml/badge.svg)](https://github.com/chius-n/awesome-ghibli-images/actions/workflows/sync-check.yml)
+[![Link Check](https://github.com/chius-cc/awesome-ghibli-images/actions/workflows/links.yml/badge.svg)](https://github.com/chius-cc/awesome-ghibli-images/actions/workflows/links.yml)
+[![Sync Check](https://github.com/chius-cc/awesome-ghibli-images/actions/workflows/sync-check.yml/badge.svg)](https://github.com/chius-cc/awesome-ghibli-images/actions/workflows/sync-check.yml)
 
 </div>
 
